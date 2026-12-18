@@ -49,7 +49,8 @@ function start() {
   } }]);
 
   const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css',
-    '.wasm': 'application/wasm', '.svg': 'image/svg+xml', '.ttf': 'font/ttf', '.json': 'application/json' };
+    '.wasm': 'application/wasm', '.svg': 'image/svg+xml', '.webp': 'image/webp',
+    '.ttf': 'font/ttf', '.woff2': 'font/woff2', '.json': 'application/json' };
 
   // Install on every session before a renderer can use it.
   app.on('session-created', ses => {
@@ -87,7 +88,7 @@ function start() {
       } catch { return new Response('Not found', { status: 404 }); }
     });
     const win = new BrowserWindow({
-      title: 'MoldForge Offline — network blocked', width: 1440, height: 960,
+      title: 'NordicCast Offline — network blocked', width: 1440, height: 960,
       webPreferences: { session: ses, sandbox: true, contextIsolation: true,
         nodeIntegration: false, webviewTag: false, webSecurity: true, navigateOnDragDrop: false }
     });
@@ -96,7 +97,7 @@ function start() {
     return win;
   }).catch(error => {
     console.error(error);
-    dialog.showErrorBox('MoldForge Offline could not start', error.message);
+    dialog.showErrorBox('NordicCast Offline could not start', error.message);
     app.exit(1);
   });
   app.on('window-all-closed', () => app.quit());
