@@ -1,2 +1,2 @@
-An offline Windows wrapper for [NordicCast (formerly MoldForge)](https://nordiclayerlab.se/nordiccast/app/) that bundles the website locally and blocks outbound requests, built with Node.js 26.13.1 and packaged with Electron 45.8.2 (bundled Node.js 24.24.0).
-Build the portable 1.0.3 EXE with Node.js 26.13.1 using `npm ci` and `npm run dist`, or find published builds in [Releases](https://github.com/Just8it/MoldForgeWrapper/releases).
+An offline Windows wrapper for [NordicCast (formerly MoldForge)](https://nordiclayerlab.se/nordiccast/app/) that bundles the website locally and blocks outbound requests, built with Node.js 26.15.1 and packaged with Electron 45.8.2 (bundled Node.js 24.24.0).
+Build the portable 1.0.3 EXE with Node.js 26.15.1 using `npm ci` and `npm run dist`, or find published builds in [Releases](https://github.com/Just8it/MoldForgeWrapper/releases).
